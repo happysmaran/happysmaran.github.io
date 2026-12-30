@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publications | Smaran Vallabhaneni</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="canonical" href="https://smaran-vallabhaneni.com/publications.html">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="nav-inner">
+                <a href="index.html" class="logo">S_VALLABHANENI</a>
+                <button class="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <div class="nav-links desktop-nav">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="index.html#skills">Skills</a>
+                    <a href="Smaran_Vallabhaneni_Resume.pdf">Resume</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="experiences.html">Experiences</a>
+                    <a href="certifications.html">Certifications</a>
+                    <a href="publications.html">Research & Publications</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu">
+        <button class="close-menu" aria-label="Close menu">×</button>
+        <div class="mobile-menu-inner">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="index.html#skills">Skills</a>
+            <a href="Smaran_Vallabhaneni_Resume.pdf">Resume</a>
+            <a href="projects.html">Projects</a>
+            <a href="experiences.html">Experiences</a>
+            <a href="certifications.html">Certifications</a>
+            <a href="publications.html">Research & Publications</a>
+        </div>
+    </div>
+
+    <main class="container" style="padding-top: 140px;">
+
+        <section class="section" id="research">
+            <h2 class="section-label">ALL PUBLICATIONS</h2>
+            <div class="pub-grid pub-list">
+                <a href="https://doi.org/10.5281/zenodo.25298639" target="_blank" class="pub-card">
+                    <span class="pub-card-date">Dec 16, 2026</span>
+                    <h3>The Scalar Field Rendering Hypothesis: Reformulating the 3D Graphics Pipeline as 2D Spatial Arithmetic</h3>
+                    <p class="pub-card-source">Zenodo</p>
+                    <p class="pub-card-summary">This paper proposes that for height-field surfaces under orthographic projection, the standard 3D rendering pipeline reduces to arithmetic on a 2D scalar grid. Visibility becomes a 1D argmax per screen column, surface normals come from finite differences with no cross products, and shadows become 1D line scans.</p>
+                </a>
+
+                <a href="https://doi.org/10.58445/rars.2876" target="_blank" class="pub-card">
+                    <span class="pub-card-date">Aug 4, 2025</span>
+                    <h3>C++ Memory Safety and Integrity Evaluation</h3>
+                    <p class="pub-card-source">Research Archive of Rising Scholars</p>
+                    <p class="pub-card-summary">This paper analyzes C++'s memory model and puts it through rigorous testing, comparing memory usage and resistance to leaks between different types of programming techniques, datatypes, and sanitizers, and compares the results to Java, which has an automated JVM and garbage collector.</p>
+                </a>
+
+                <a href="https://doi.org/10.58445/rars.1783" target="_blank" class="pub-card">
+                    <span class="pub-card-date">Oct 18, 2024</span>
+                    <h3>Performance Evaluation of C++ and Java Programs for Portable Devices</h3>
+                    <p class="pub-card-source">Research Archive of Rising Scholars</p>
+                    <p class="pub-card-summary">This paper analyzes the performance of C++ and Java in an Android environment, measuring their runtime and memory usage between various searching and sorting algorithms. The goal of this paper is to emphasize the potential of using C++ more in app and program development in resource-intensive tasks, where Java could potentially lag behind.</p>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/happysmaran" target="_blank" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/smaran-vallabhaneni" target="_blank" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="Smaran_Vallabhaneni_Resume.pdf" target="_blank" aria-label="Resume">
+                <i class="fas fa-address-card"></i>
+            </a>
+            <a href="mailto:smaranvallabhaneni@gmail.com" aria-label="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+        <p>SMARAN VALLABHANENI // 2026</p>
+        <p style="margin-top: 15px;">
+            <a href="directory.html" style="color: var(--text-light); text-decoration: none; font-size: 0.85rem; opacity: 0.7;">Site Directory</a>
+        </p>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const mobileMenu = document.querySelector('.mobile-menu');
+
+        if (hamburger && mobileMenu) {
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                mobileMenu.classList.toggle('active');
+            });
+
+            document.querySelector('.close-menu')?.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                mobileMenu.classList.remove('active');
+            });
+
+            document.querySelectorAll('.mobile-menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                });
+            });
+
+            document.addEventListener('keydown', e => {
+                if (e.key === 'Escape' && mobileMenu.classList.contains('active')) {
+                    hamburger.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
