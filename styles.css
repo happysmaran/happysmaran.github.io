@@ -16,6 +16,10 @@
     padding: 0;
 }
 
+html {
+    scrollbar-gutter: stable;
+}
+
 body {
     background: var(--bg);
     color: var(--text);
@@ -233,7 +237,7 @@ nav {
 }
 
 .skills-compact {
-    max-width: 900px;
+    max-width: none;
     margin: 0 auto;
 }
 
@@ -755,8 +759,6 @@ footer {
     display: flex;
     flex-direction: column;
     gap: 28px;
-    max-width: 1000px;
-    margin: 0 auto;
 }
 
 .exp-item {
@@ -823,7 +825,6 @@ footer {
     font-size: 0.95rem;
     color: var(--text-light);
     line-height: 1.6;
-    max-width: 780px;
 }
 
 .exp-points li + li {
@@ -941,4 +942,287 @@ footer {
     .exp-slot:not(:first-child) {
         display: none;
     }
+}
+
+.degree-line,
+.section-label,
+.pub-card-date,
+.pub-card-source,
+.cert-card-date,
+.cert-card-issuer,
+.cert-card-skills,
+.exp-date,
+.exp-card-org,
+.exp-slot figcaption,
+.fold summary,
+footer p {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.fold summary {
+    display: inline-block;
+    cursor: pointer;
+    font-size: 0.82rem;
+    color: var(--text-light);
+    list-style: none;
+}
+
+.fold summary::-webkit-details-marker {
+    display: none;
+}
+
+.fold summary::before {
+    content: '+ ';
+}
+
+.fold[open] summary::before {
+    content: '\2212  ';
+}
+
+.fold summary:hover {
+    color: var(--link);
+}
+
+.pill-fold {
+    padding: 0 20px 20px;
+}
+
+.bento-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.pill-fold {
+    margin-top: auto;
+}
+
+.project-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+@media (min-width: 1001px) {
+    .bento-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+
+    .bento-item {
+        grid-column: span 2;
+    }
+
+    .bento-item.featured {
+        grid-column: span 3;
+    }
+
+    .bento-item.featured .bento-img {
+        height: 320px;
+    }
+
+    .bento-item.lead {
+        grid-column: 1 / -1;
+    }
+
+    .bento-item.lead {
+        display: grid;
+        grid-template-columns: 3fr 2fr;
+        grid-template-rows: 1fr auto auto auto 1fr;
+        min-height: 440px;
+    }
+
+    .bento-item.lead .project-link {
+        display: contents;
+    }
+
+    .bento-item.lead .bento-img {
+        grid-column: 1;
+        grid-row: 1 / -1;
+        height: 0;
+        min-height: 100%;
+        object-position: left top;
+    }
+
+    .bento-item.lead .bento-overlay,
+    .bento-item.lead .pills-key,
+    .bento-item.lead .pill-fold {
+        grid-column: 2;
+    }
+
+    .bento-item.lead .bento-overlay {
+        grid-row: 2;
+    }
+
+    .bento-item.lead .pills-key {
+        grid-row: 3;
+    }
+
+    .bento-item.lead .pill-fold {
+        grid-row: 4;
+    }
+
+    .bento-item.lead h3 {
+        font-size: 2rem;
+    }
+}
+
+.pills-key {
+    padding: 0 20px;
+    margin-top: 0;
+}
+
+@media (min-width: 1001px) {
+    #skills .skills-row {
+        display: grid;
+        grid-template-columns: 220px 1fr;
+        gap: 32px;
+    }
+}
+
+.exp-slot:has(img, video)::before {
+    display: none;
+}
+
+.exp-slot img[src*="/web-"] {
+    aspect-ratio: 1920 / 1030;
+}
+
+@media (min-width: 1001px) {
+    .exp-main:has(.exp-gallery) {
+        display: grid;
+        grid-template-columns: 3fr 2fr;
+        grid-template-rows: auto auto auto auto 1fr;
+        column-gap: 28px;
+        align-items: start;
+    }
+
+    .exp-main:has(.exp-gallery) > * {
+        grid-column: 1;
+    }
+
+    .exp-main > .exp-gallery {
+        grid-column: 2;
+        grid-row: 1 / span 5;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: 0;
+    }
+
+    .exp-gallery .exp-slot:first-child,
+    .exp-gallery .exp-slot:nth-child(2):last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+.page-field {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+@media (max-width: 1000px), (hover: none) {
+    .page-field {
+        display: none;
+    }
+}
+
+.nav-links {
+    white-space: nowrap;
+}
+
+@media (min-width: 1001px) and (max-width: 1180px) {
+    .nav-links a {
+        margin-left: 16px;
+        font-size: 0.9rem;
+    }
+
+    .logo {
+        font-size: 1.15rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding-top: 116px;
+    }
+
+    .hero-sub {
+        font-size: 0.95rem;
+        line-height: 1.45;
+    }
+
+    .degree-line {
+        font-size: 0.72rem;
+        line-height: 1.7;
+        margin-top: 8px;
+    }
+
+    .hero-bio {
+        font-size: 0.98rem;
+    }
+}
+
+.field-links {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.field-links a {
+    position: absolute;
+    top: -12px;
+    left: -7px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 24px;
+    pointer-events: auto;
+    white-space: nowrap;
+    font: 500 0.75rem 'JetBrains Mono', ui-monospace, monospace;
+    color: var(--text-light);
+    text-decoration: none;
+}
+
+.field-links a[hidden] {
+    display: none;
+}
+
+.field-links a::before {
+    content: '';
+    width: 7px;
+    height: 7px;
+    margin: 0 3px;
+    border-radius: 50%;
+    background: rgb(70, 170, 255);
+    transition: transform 0.2s ease;
+}
+
+.field-links a::after {
+    content: '';
+    position: absolute;
+    inset: 0 0 -28px 0;
+}
+
+.field-links a:hover,
+.field-links a:focus-visible {
+    color: var(--text);
+}
+
+.field-links a:hover::before,
+.field-links a:focus-visible::before {
+    transform: scale(1.6);
+}
+
+@media (max-width: 1000px), (hover: none) {
+    .field-links {
+        display: none;
+    }
+}
+
+
+.field-links a {
+    text-shadow: 0 0 4px var(--bg), 0 0 4px var(--bg), 0 0 8px var(--bg);
+    color: var(--text);
 }

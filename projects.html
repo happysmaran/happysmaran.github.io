@@ -4,9 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Smaran Vallabhaneni</title>
+    <meta name="description" content="Software projects by Smaran Vallabhaneni, including CLOS, ClassicTunes, and W.A.G.E.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Projects | Smaran Vallabhaneni">
+    <meta property="og:description" content="Software projects by Smaran Vallabhaneni, including CLOS, ClassicTunes, and W.A.G.E.">
+    <meta property="og:url" content="https://smaran-vallabhaneni.com/projects.html">
+    <meta property="og:image" content="https://smaran-vallabhaneni.com/images/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/x-icon" href="images/favicon.png">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
@@ -26,8 +35,8 @@
                     <a href="index.html#skills">Skills</a>
                     <a href="Smaran_Vallabhaneni_Resume.pdf">Resume</a>
                     <a href="projects.html">Projects</a>
-                    <a href="certifications.html">Certifications</a>
                     <a href="experiences.html">Experiences</a>
+                    <a href="certifications.html">Certifications</a>
                     <a href="publications.html">Research & Publications</a>
                 </div>
             </div>
@@ -42,8 +51,8 @@
             <a href="index.html#skills">Skills</a>
             <a href="Smaran_Vallabhaneni_Resume.pdf">Resume</a>
             <a href="projects.html">Projects</a>
-            <a href="certifications.html">Certifications</a>
             <a href="experiences.html">Experiences</a>
+            <a href="certifications.html">Certifications</a>
             <a href="publications.html">Research & Publications</a>
         </div>
     </div>
@@ -54,21 +63,64 @@
             <h2 class="section-label">ALL PROJECTS</h2>
             <div class="bento-grid">
 
-                <a href="https://closapp.org/" target="_blank" class="bento-item project-link">
-                    <img class="bento-img" src="images/clos.png" alt="CLOS">
-                    <div class="bento-overlay">
-                        <h3>CLOS</h3>
-                        <p>Offline math utility with  graphing, autodiff, equation solving, simulations, scripting, CLI and GUI capable of doing just about anything.</p>
+                <div class="bento-item featured lead">
+                    <a href="https://closapp.org/" target="_blank" class="project-link">
+                        <img class="bento-img" src="images/clos.png" alt="CLOS">
+                        <div class="bento-overlay">
+                            <h3>CLOS</h3>
+                            <p>Offline math utility with  graphing, autodiff, equation solving, simulations, scripting, CLI and GUI capable of doing just about anything.</p>
+                        </div>
+                    </a>
+                    <div class="pills-container pills-key">
+                        <span class="pill">Java</span>
+                        <span class="pill">C++</span>
+                        <span class="pill">C</span>
+                        <span class="pill">MySQL</span>
+                        <span class="pill">HTML</span>
+                        <span class="pill">CSS</span>
+                        <span class="pill">Algorithm Development</span>
+                        <span class="pill">Data Structures</span>
+                        <span class="pill">CI/CD Pipelines</span>
+                        <span class="pill">UI/UX</span>
+                    </div>
+                    <details class="fold pill-fold">
+                        <summary>More</summary>
                         <div class="pills-container">
-                            <span class="pill">Java</span>
-                            <span class="pill">C++</span>
-                            <span class="pill">C</span>
-                            <span class="pill">HTML</span>
-                            <span class="pill">CSS</span>
-                            <span class="pill">MySQL</span>
                             <span class="pill">IntelliJ</span>
                             <span class="pill">Visual Studio / Code</span>
                             <span class="pill">Eclipse IDE</span>
+                            <span class="pill">Git</span>
+                            <span class="pill">Version Control</span>
+                            <span class="pill">Databases</span>
+                            <span class="pill">Database Management</span>
+                            <span class="pill">Testing and Debugging</span>
+                        </div>
+                    </details>
+                </div>
+
+                <div class="bento-item featured">
+                    <a href="https://smaran-vallabhaneni.com/ClassicTunes/" target="_blank" class="project-link">
+                        <img class="bento-img" src="images/classictunes.png" alt="ClassicTunes">
+                        <div class="bento-overlay">
+                            <h3>ClassicTunes</h3>
+                            <p>Native macOS audio player reviving legacy iTunes aesthetics with modern performance and system audio integration. Developed with the help of Google Gemini and GitHub Copilot + Qwen 2.5 Coder.</p>
+                        </div>
+                    </a>
+                    <div class="pills-container pills-key">
+                        <span class="pill">Swift</span>
+                        <span class="pill">SwiftUI</span>
+                        <span class="pill">Metal API</span>
+                        <span class="pill">Xcode</span>
+                        <span class="pill">RAG Systems</span>
+                        <span class="pill">Ollama</span>
+                        <span class="pill">Encryption</span>
+                    </div>
+                    <details class="fold pill-fold">
+                        <summary>More</summary>
+                        <div class="pills-container">
+                            <span class="pill">Adobe Creative Suite</span>
+                            <span class="pill">Visual Studio Code</span>
+                            <span class="pill">GitHub Copilot</span>
                             <span class="pill">Git</span>
                             <span class="pill">Version Control</span>
                             <span class="pill">CI/CD Pipelines</span>
@@ -79,22 +131,29 @@
                             <span class="pill">Algorithm Development</span>
                             <span class="pill">Data Structures</span>
                         </div>
-                    </div>
-                </a>
+                    </details>
+                </div>
 
-                <a href="https://smaran-vallabhaneni.com/W.A.G.E/" target="_blank" class="bento-item project-link">
-                    <img class="bento-img" src="images/wage.png" alt="W.A.G.E.">
-                    <div class="bento-overlay">
-                        <h3>W.A.G.E.</h3>
-                        <p>Work Aggregation and Guidance Engine - A local-first AI job search strategy tool designed to make pre-application strategies more streamlined and easier, with a fit score, tailored resume bullets, and outreach drafting.</p>
+                <div class="bento-item featured">
+                    <a href="https://smaran-vallabhaneni.com/W.A.G.E/" target="_blank" class="project-link">
+                        <img class="bento-img" src="images/wage.png" alt="W.A.G.E.">
+                        <div class="bento-overlay">
+                            <h3>W.A.G.E.</h3>
+                            <p>Work Aggregation and Guidance Engine - A local-first AI job search strategy tool designed to make pre-application strategies more streamlined and easier, with a fit score, tailored resume bullets, and outreach drafting.</p>
+                        </div>
+                    </a>
+                    <div class="pills-container pills-key">
+                        <span class="pill">Typescript</span>
+                        <span class="pill">Next.js</span>
+                        <span class="pill">Python</span>
+                        <span class="pill">Ollama</span>
+                        <span class="pill">React Native</span>
+                        <span class="pill">MySQL</span>
+                        <span class="pill">Artificial Intelligence</span>
+                    </div>
+                    <details class="fold pill-fold">
+                        <summary>More</summary>
                         <div class="pills-container">
-                            <span class="pill">Typescript</span>
-                            <span class="pill">Next.js</span>
-                            <span class="pill">React Native</span>
-                            <span class="pill">Python</span>
-                            <span class="pill">MySQL</span>
-                            <span class="pill">Ollama</span>
-                            <span class="pill">Artificial Intelligence</span>
                             <span class="pill">GitHub Copilot</span>
                             <span class="pill">Git</span>
                             <span class="pill">Version Control</span>
@@ -109,71 +168,56 @@
                             <span class="pill">Classification Algorithms</span>
                             <span class="pill">Data Structures</span>
                         </div>
-                    </div>
-                </a>
+                    </details>
+                </div>
 
-                <a href="https://smaran-vallabhaneni.com/ClassicTunes/" target="_blank" class="bento-item project-link">
-                    <img class="bento-img" src="images/classictunes.png" alt="ClassicTunes">
-                    <div class="bento-overlay">
-                        <h3>ClassicTunes</h3>
-                        <p>Native macOS audio player reviving legacy iTunes aesthetics with modern performance and system audio integration. Developed with the help of Google Gemini and GitHub Copilot + Qwen 2.5 Coder.</p>
-                        <div class="pills-container">
-                            <span class="pill">Swift</span>
-                            <span class="pill">SwiftUI</span>
-                            <span class="pill">Metal API</span>
-                            <span class="pill">Adobe Creative Suite</span>
-                            <span class="pill">Xcode</span>
-                            <span class="pill">Visual Studio Code</span>
-                            <span class="pill">GitHub Copilot</span>
-                            <span class="pill">Git</span>
-                            <span class="pill">Version Control</span>
-                            <span class="pill">CI/CD Pipelines</span>
-                            <span class="pill">UI/UX</span>
-                            <span class="pill">RAG Systems</span>
-                            <span class="pill">Ollama</span>
-                            <span class="pill">Databases</span>
-                            <span class="pill">Database Management</span>
-                            <span class="pill">Testing and Debugging</span>
-                            <span class="pill">Algorithm Development</span>
-                            <span class="pill">Data Structures</span>
-                            <span class="pill">Encryption</span>
+                <div class="bento-item">
+                    <a href="https://github.com/happysmaran/Specter" target="_blank" class="project-link">
+                        <img class="bento-img" src="images/specter.png" alt="Specter">
+                        <div class="bento-overlay">
+                            <h3>Specter</h3>
+                            <p>Local, privacy-first AI screen agent designed to automate and perform computer tasks with simple prompts for power users, and engineered for KDE Plasma on Wayland. Powered by Ollama.</p>
                         </div>
+                    </a>
+                    <div class="pills-container pills-key">
+                        <span class="pill">Python</span>
+                        <span class="pill">Artificial Intelligence</span>
+                        <span class="pill">Ollama</span>
+                        <span class="pill">Linux Kernel</span>
+                        <span class="pill">Real-time Processing</span>
+                        <span class="pill">Data Structures</span>
                     </div>
-                </a>
-
-                <a href="https://github.com/happysmaran/Specter" target="_blank" class="bento-item project-link">
-                    <img class="bento-img" src="images/specter.png" alt="3D Gesture Tracking">
-                    <div class="bento-overlay">
-                        <h3>Specter</h3>
-                        <p>Local, privacy-first AI screen agent designed to automate and perform computer tasks with simple prompts for power users, and engineered for KDE Plasma on Wayland. Powered by Ollama.</p>
+                    <details class="fold pill-fold">
+                        <summary>More</summary>
                         <div class="pills-container">
-                            <span class="pill">Python</span>
-                            <span class="pill">Artificial Intelligence</span>
-                            <span class="pill">Real-time Processing</span>
-                            <span class="pill">Ollama</span>
-                            <span class="pill">Linux Kernel</span>
                             <span class="pill">Git</span>
                             <span class="pill">GitHub</span>
                             <span class="pill">Version Control</span>
-                            <span class="pill">Data Structures</span>
                             <span class="pill">Testing and Debugging</span>
                         </div>
-                    </div>
-                </a>
+                    </details>
+                </div>
 
-                <a href="https://smaran-vallabhaneni.com/3D-Gesture-Tracking/" target="_blank" class="bento-item project-link">
-                    <img class="bento-img" src="images/3dtrack.png" alt="3D Gesture Tracking">
-                    <div class="bento-overlay">
-                        <h3>3D Gesture Tracking</h3>
-                        <p>Real-time 3D gesture recognition and tracking application for Blender 5.0+ using computer vision and hand detection algorithms to control the 3D Viewport. Developed with the help of Claude Code.</p>
+                <div class="bento-item">
+                    <a href="https://smaran-vallabhaneni.com/3D-Gesture-Tracking/" target="_blank" class="project-link">
+                        <img class="bento-img" src="images/3dtrack.png" alt="3D Gesture Tracking">
+                        <div class="bento-overlay">
+                            <h3>3D Gesture Tracking</h3>
+                            <p>Real-time 3D gesture recognition and tracking application for Blender 5.0+ using computer vision and hand detection algorithms to control the 3D Viewport. Developed with the help of Claude Code.</p>
+                        </div>
+                    </a>
+                    <div class="pills-container pills-key">
+                        <span class="pill">Python</span>
+                        <span class="pill">OpenCV</span>
+                        <span class="pill">MediaPipe</span>
+                        <span class="pill">Blender Python API</span>
+                        <span class="pill">Computer Vision</span>
+                        <span class="pill">Blender</span>
+                    </div>
+                    <details class="fold pill-fold">
+                        <summary>More</summary>
                         <div class="pills-container">
-                            <span class="pill">Python</span>
-                            <span class="pill">Computer Vision</span>
                             <span class="pill">Machine Learning</span>
-                            <span class="pill">OpenCV</span>
-                            <span class="pill">MediaPipe</span>
-                            <span class="pill">Blender Python API</span>
-                            <span class="pill">Blender</span>
                             <span class="pill">Real-time Processing</span>
                             <span class="pill">Visual Studio Code</span>
                             <span class="pill">Claude Code</span>
@@ -184,22 +228,29 @@
                             <span class="pill">Data Structures</span>
                             <span class="pill">Testing and Debugging</span>
                         </div>
-                    </div>
-                </a>
+                    </details>
+                </div>
 
-                <a href="https://github.com/happysmaran/OSM2Mesh" target="_blank" class="bento-item project-link">
-                    <img class="bento-img" src="images/osm2mesh.png" alt="OSM2Mesh">
-                    <div class="bento-overlay">
-                        <h3>OSM2Mesh</h3>
-                        <p>A procedural 3D city generator converting raw OpenStreetMap vector data into game-ready 3D meshes. Features multi-tier extrusion, deterministic material inference, and a multi-threaded interactive GUI workspace.</p>
+                <div class="bento-item">
+                    <a href="https://github.com/happysmaran/OSM2Mesh" target="_blank" class="project-link">
+                        <img class="bento-img" src="images/osm2mesh.png" alt="OSM2Mesh">
+                        <div class="bento-overlay">
+                            <h3>OSM2Mesh</h3>
+                            <p>A procedural 3D city generator converting raw OpenStreetMap vector data into game-ready 3D meshes. Features multi-tier extrusion, deterministic material inference, and a multi-threaded interactive GUI workspace.</p>
+                        </div>
+                    </a>
+                    <div class="pills-container pills-key">
+                        <span class="pill">Python</span>
+                        <span class="pill">Procedural Generation</span>
+                        <span class="pill">3D Graphics</span>
+                        <span class="pill">OpenStreetMap</span>
+                        <span class="pill">Geospatial Data</span>
+                        <span class="pill">Tkinter</span>
+                    </div>
+                    <details class="fold pill-fold">
+                        <summary>More</summary>
                         <div class="pills-container">
-                            <span class="pill">Python</span>
-                            <span class="pill">Procedural Generation</span>
-                            <span class="pill">3D Graphics</span>
-                            <span class="pill">Geospatial Data</span>
-                            <span class="pill">Tkinter</span>
                             <span class="pill">API Integration</span>
-                            <span class="pill">OpenStreetMap</span>
                             <span class="pill">Algorithm Development</span>
                             <span class="pill">Data Structures</span>
                             <span class="pill">Git</span>
@@ -207,63 +258,84 @@
                             <span class="pill">CI/CD Pipelines</span>
                             <span class="pill">Testing and Debugging</span>
                         </div>
-                    </div>
-                </a>
+                    </details>
+                </div>
 
-                <a href="https://github.com/happysmaran/OuroborOS" target="_blank" class="bento-item project-link">
-                    <img class="bento-img" src="images/ouroboros.png" alt="Whoa-Scope">
-                    <div class="bento-overlay">
-                        <h3>OuroborOS</h3>
-                        <p>A "security-by-suicide" Linux distribution. It is a high-paranoia environment designed to monitor its own system logs and immediately initiate a "Self-Destruct" sequence and a kernel panic when an invalid command is detected.</p>
+                <div class="bento-item">
+                    <a href="https://github.com/happysmaran/OuroborOS" target="_blank" class="project-link">
+                        <img class="bento-img" src="images/ouroboros.png" alt="OuroborOS">
+                        <div class="bento-overlay">
+                            <h3>OuroborOS</h3>
+                            <p>A "security-by-suicide" Linux distribution. It is a high-paranoia environment designed to monitor its own system logs and immediately initiate a "Self-Destruct" sequence and a kernel panic when an invalid command is detected.</p>
+                        </div>
+                    </a>
+                    <div class="pills-container pills-key">
+                        <span class="pill">Embedded Linux</span>
+                        <span class="pill">C</span>
+                        <span class="pill">C++</span>
+                        <span class="pill">Buildroot</span>
+                        <span class="pill">Linux Kernel</span>
+                        <span class="pill">Bash</span>
+                    </div>
+                    <details class="fold pill-fold">
+                        <summary>More</summary>
                         <div class="pills-container">
-                            <span class="pill">Embedded Linux</span>
                             <span class="pill">Embedded Systems</span>
-                            <span class="pill">Linux Kernel</span>
-                            <span class="pill">C</span>
-                            <span class="pill">C++</span>
-                            <span class="pill">Bash</span>
-                            <span class="pill">Buildroot</span>
                             <span class="pill">Git</span>
                             <span class="pill">Testing and Debugging</span>
                         </div>
-                    </div>
-                </a>
+                    </details>
+                </div>
 
-                <a href="https://github.com/happysmaran/mousesteering" target="_blank" class="bento-item project-link">
-                    <img class="bento-img" src="images/mousesteer.jpg" alt="MouseSteering">
-                    <div class="bento-overlay">
-                        <h3>MouseSteering</h3>
-                        <p>Utility mapping mouse movement to virtual joystick axes for precise analog control in racing sims and games.</p>
+                <div class="bento-item">
+                    <a href="https://github.com/happysmaran/mousesteering" target="_blank" class="project-link">
+                        <img class="bento-img" src="images/mousesteer.jpg" alt="MouseSteering">
+                        <div class="bento-overlay">
+                            <h3>MouseSteering</h3>
+                            <p>Utility mapping mouse movement to virtual joystick axes for precise analog control in racing sims and games.</p>
+                        </div>
+                    </a>
+                    <div class="pills-container pills-key">
+                        <span class="pill">C#</span>
+                        <span class="pill">.NET</span>
+                        <span class="pill">Visual Studio Code</span>
+                        <span class="pill">Git</span>
+                    </div>
+                    <details class="fold pill-fold">
+                        <summary>More</summary>
                         <div class="pills-container">
-                            <span class="pill">C#</span>
-                            <span class="pill">.NET</span>
+                            <span class="pill">Version Control</span>
+                            <span class="pill">Testing and Debugging</span>
+                        </div>
+                    </details>
+                </div>
+
+                <div class="bento-item">
+                    <a href="https://github.com/rivques/whoa-scope" target="_blank" class="project-link">
+                        <img class="bento-img" src="images/whoascope.png" alt="Whoa-Scope">
+                        <div class="bento-overlay">
+                            <h3>Whoa-Scope</h3>
+                            <p>The modernized open-source oscilloscope tool for hardware labs at Olin, made in collaboration. Featuring themes, accessibility fonts, native file export tooltips, stability fixes, and more.</p>
+                        </div>
+                    </a>
+                    <div class="pills-container pills-key">
+                        <span class="pill">Python</span>
+                        <span class="pill">Kivy</span>
+                        <span class="pill">matplotlib</span>
+                        <span class="pill">Embedded Systems</span>
+                        <span class="pill">UI/UX</span>
+                        <span class="pill">CI/CD Pipelines</span>
+                    </div>
+                    <details class="fold pill-fold">
+                        <summary>More</summary>
+                        <div class="pills-container">
                             <span class="pill">Visual Studio Code</span>
                             <span class="pill">Git</span>
                             <span class="pill">Version Control</span>
                             <span class="pill">Testing and Debugging</span>
                         </div>
-                    </div>
-                </a>
-
-                <a href="https://github.com/rivques/whoa-scope" target="_blank" class="bento-item project-link">
-                    <img class="bento-img" src="images/whoascope.png" alt="Whoa-Scope">
-                    <div class="bento-overlay">
-                        <h3>Whoa-Scope</h3>
-                        <p>The modernized open-source oscilloscope tool for hardware labs at Olin, made in collaboration. Featuring themes, accessibility fonts, native file export tooltips, stability fixes, and more.</p>
-                        <div class="pills-container">
-                            <span class="pill">Python</span>
-                            <span class="pill">matplotlib</span>
-                            <span class="pill">Kivy</span>
-                            <span class="pill">Visual Studio Code</span>
-                            <span class="pill">Git</span>
-                            <span class="pill">Version Control</span>
-                            <span class="pill">CI/CD Pipelines</span>
-                            <span class="pill">UI/UX</span>
-                            <span class="pill">Testing and Debugging</span>
-                            <span class="pill">Embedded Systems</span>
-                        </div>
-                    </div>
-                </a>
+                    </details>
+                </div>
 
             </div>
         </section>
